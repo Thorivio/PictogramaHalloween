@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.cuadrante-completo {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    container-type: inline-size;
+}
+
+.imagen-juego {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: fill;
+}
+
+.cuadrante-izquierdo,
+.cuadrante-central,
+.cuadrante-derecho {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: contents;
+}
+
+.contenedor-mascota {
+    position: absolute;
+    top: 80%;
+    left: 33%;
+    width: 20%;
+}
+
+.mascota {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenedor-vidas-rip{
+    position: absolute;
+    top: 23%;
+    left: 48%;
+    rotate: -10deg;
+    display: flex;
+    justify-content: center;
+    width: 8%;
+}
+
+.vida {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.contenedor-emoticonos {
+    position: absolute;
+    top: 32%;
+    left: 44.5%;
+    rotate: -13deg;
+    font-size: 3vw;
+    letter-spacing: 86%;
+    display: block;
+}
+
+.contenedor-respuesta {
+    position: absolute;
+    top: 63%;
+    left: 9%;
+    width: 100%;
+    z-index: 10;
+    rotate: -12.5deg;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5cqw;
+}
+
+.texto-respuesta {
+    width: 25%;
+    padding: 0.5cqw;
+    text-align: center;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 1.5cqw;
+    outline: none;
+}
+
+.enviar {
+    padding: 0.5cqw 1.5cqw;
+    font-size: 1.2cqw;
+    cursor: pointer;
+    border: 0.1cqw solid brown;
+    border-radius: 0cqw;
+    transition: transform 0.1s;
+}
+
+.contenedor-cronometro {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    font-size: 2vw;
+    color: aliceblue;
+    z-index: 10;
+    font-family: "Nosifer", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.cronometro {
+    font-family: "Nosifer", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+/*.mascota {
+    width: 400px;
+    margin-left: -75px;
+    margin-top: 310px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    object-fit: scale-down;
+    position: absolute;
+}
+
+.contenedor-principal {
+    width: 80vh;
+    max-width: 600px;
+    min-height: 450px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+#contenedor-emojis {
+    margin-bottom: 310px;
+    display: flex;
+    font-size: 4rem;
+    transform: translateX(55px) translateY(45px) rotate(350deg);
+}
+
+#emoji1{
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+#emoji2 {
+    margin-right: 17px;
+}
+
+
+.nombre-pelicula {
+    width: 28%; 
+    height: 16%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    rotate: 347deg;
+    margin-top: 200px;
+    margin-left: 210px;
+    position:absolute;
+}
+
+.nombre-pelicula input {
+    width: 100%;
+    height: 100%;
+    padding: 2% 5%;
+    font-size: 1.32rem;
+    color: #000000; 
+    background: transparent; 
+    border: none; 
+    text-align: center;
+}
+
+#input-nombrePelicula::placeholder {
+    color: #3e3b3b;
+}
+
+.enviar {
+    margin-top: 695px;
+    margin-right: 35px;
+    background: none;
+    font-size: 2.0rem;
+    cursor: pointer;
+    rotate: 347deg;
+    translate: 156px -130px;
+    color: rgb(87,38,37);
+    width: 290px;
+    position: absolute;
+    border: 10px solid;
+    border-radius: 15px;
+
+
+}*/

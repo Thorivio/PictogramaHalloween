@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/icon.png">
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nosifer&display=swap" rel="stylesheet">
+
+
+    <title>Pictograma Halloween</title>
+    <script type="module" src="app.js" defer></script>
+</head>
+<body>
+    <main class="cuadrante-completo">
+        <img class="imagen-juego" src="img/fondo-juego.png" alt="lapida">
+        <section class="cuadrante-izquierdo">
+            <figure class="contenedor-mascota">
+                <img class="mascota" src="img/gato.png"/>
+            </figure>
+            <figure class="cartel-pista">
+
+            </figure>
+        </section>
+
+
+        <section class="cuadrante-central">
+            <div class="contenedor-vidas-rip">
+                    <img id="uno" class="vida" src="img/R.png" alt="vida-R"/>
+                    <img id="dos" class="vida" src="img/I.png" alt="vida-I"/>
+                    <img id="tres" class="vida" src="img/P.png" alt="vida-P"/>
+                </div>
+            </div>
+            <div id="contenedor-emojis" class="contenedor-emoticonos">
+                <p class="emoticonos" id="emoji1">🎃</p>
+                <p class="emoticonos"id="emoji2">🎄</p>
+                <p class="emoticonos" id="emjoi3">😢</p>
+            </div>
+            <form class="contenedor-respuesta">
+                <input class="texto-respuesta" type="text" placeholder="ESCRIBE TU RESPUESTA...">
+
+                <div class="contenedor-boton-respuesta">
+                    <button class="enviar" id="boton-enviar" type="submit">Enviar</button>
+                </div>
+            </form>
+        </section>
+
+
+        <section class="cuadrante-derecho">
+            <div class="contenedor-cronometro">
+                <div class="cronometro">00:00:00</div>
+            </div>
+            <div class="contenedor-respuestas-correctas">
+
+            </div>
+        </section>
+    </main> 
+</body>
+</html>
